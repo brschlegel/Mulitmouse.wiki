@@ -4,7 +4,7 @@ First things first you are going to need the MyLib folder. This includes all of 
 ## Configuration Properties
 Under General in Configuration properties, find the Additional Library Directories field. Add:
 * [PathToMyLib]\SFML-2.5.1\lib
-* [PathToMyLib]\lib\x32
+* [PathToMyLib]\lib\x32 <br>
 Under Debugging in Configuration Properties, find the Environment field. Add:
 * PATH=%PATH%;[PathToMyLib]\dll\x32
 ## C/C++
