@@ -14,7 +14,7 @@ Under General in C/C++, find the Additional Include Directories field. Add:
 ## Linker 
 Under Input, find the Additional Dependencies field, Add:
 * box2d.lib
-##VC++ Directories, find the Library Directories field, Add:
+## VC++ Directories, find the Library Directories field, Add:
 * [PathToMyLib]\class
 
 **Make sure you're build target is x86, not x64**
