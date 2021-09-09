@@ -11,6 +11,8 @@ Under Debugging in Configuration Properties, find the Environment field. Add:
 Under General in C/C++, find the Additional Include Directories field. Add:
 * [PathToMyLib]\include
 * [PathToMyLib]\SFML-2.5.1\include
+* The path to the directory itself (ie: C:Users/Ben/Documents/MultiMouse/MultiMouse)
+* The path to the ManyMouse library in the project (ie: C:Users/Ben/Documents/MultiMouse/MultiMouse/ManyMouse)
 ## Linker 
 Under Input, find the Additional Dependencies field, Add:
 * box2d.lib
