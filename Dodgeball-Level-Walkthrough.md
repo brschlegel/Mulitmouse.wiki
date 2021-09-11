@@ -70,3 +70,10 @@ First you need to add the name to the LevelName enum in GameObject.h.
 	activationConditions[dodgeball] = -2;
 	main->ui.buildLabelInTrigger("Dodgeball", dodgeball);</code></pre>
  After that create a level button in LevelSelect's main scene. Activate conditions are a bit weird, but its about the number of mice needed to play the minigame. A negative signifies that its actually about teams, so -2 means that you need atleast 2 mice but you could have more, like 4. A 2, such as for pong, means the game is good for 2 players.
+<br>
+Include the header file of your class in LevelManager.h, then add this case to the switch statement in change level
+<pre><code>case LevelName::Dodgeball:
+		currentLevel = new DodgeballLevel();
+		break;</code></pre>
+
+
